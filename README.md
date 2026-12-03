@@ -19,9 +19,16 @@ Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique
 - 🗺️ Topographie, relevés de terrain et géotechnique
 - 💻 Innovation numérique et outils d’aide à la décision
 
-## 🏗️ Activité complémentaire
+## 🏗️ Connaissances en génie civil
 
-- Activité de **consultant en génie civil**, en complément de mon parcours de formation.
+Je possède des connaissances théoriques et pratiques en génie civil, que je continue à développer dans le cadre de ma formation et de mes expériences de terrain.
+
+- Préparation des travaux et élaboration de DQE.
+- Métrés et estimation des quantités.
+- Suivi et supervision de chantier.
+- Compréhension des opérations courantes de travaux.
+
+Je suis étudiant en Licence 3 IRA et ne me présente pas comme ingénieur diplômé.
 
 ## 🎓 Formation technique et expérience professionnelle
 
