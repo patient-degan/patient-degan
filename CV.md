@@ -15,7 +15,7 @@ Lycée Technique et Professionnel de Pobè — obtenu en 2023.
 ## Expériences
 
 **Stage professionnel — Supervision de chantier**  
-ETONAM SERVICES | Mars à novembre 2026  
+ETONAM SERVICES | 9 mois — mars à novembre 2026  
 Chantier de rénovation | Travail en équipe
 
 Missions :
