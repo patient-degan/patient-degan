@@ -40,7 +40,7 @@ Application en développement destinée à accompagner les étudiants, technicie
 
 Le projet rassemble des outils de calcul, des ressources techniques et des fonctions de suivi et de gestion de terrain. Il évolue par étapes, avec des tests et des validations progressives.
 
-Le code source de PATIENT est actuellement conservé dans un dépôt privé pendant la phase de développement et de bêta-test. Une présentation publique du projet pourra être publiée lorsque sa diffusion sera prête.
+Le code source de PATIENT est actuellement conservé dans un dépôt privé pendant la phase de développement et de bêta-test. Consultez la [présentation publique de PATIENT](PATIENT.md) pour découvrir sa vision, ses domaines de travail et son état d’avancement.
 
 ## 🎯 Mes centres d’intérêt
 
