@@ -1,3 +1,5 @@
+![Bannière professionnelle — Patient DEGAN](https://raw.githubusercontent.com/patient-degan/patient-degan/main/assets/profile-banner.svg)
+
 # Bonjour, moi c’est Patient DEGAN 👋
 
 ### Génie rural • Infrastructures & assainissement • Innovation numérique
@@ -6,37 +8,41 @@
 
 Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique**, pour transformer les idées en solutions concrètes.
 
+---
+
 ## 👨‍🎓 À propos
 
-- 🇧🇯 Basé au Bénin
+- 🇧🇯 **Bénin**
 - 🎓 Licence 3 en Infrastructures Rurales et Assainissement
-- 🏗️ Intérêt pour les infrastructures rurales, les travaux publics et le suivi de chantier
-- 💧 Intérêt pour l’hydraulique, l’adduction d’eau potable et l’assainissement
-- 🗺️ Intérêt pour la topographie, les relevés de terrain et la géotechnique
-- 💻 Passionné par le numérique et les outils d’aide à la décision
+- 🏗️ Infrastructures rurales, travaux publics et suivi de chantier
+- 💧 Hydraulique, adduction d’eau potable et assainissement
+- 🗺️ Topographie, relevés de terrain et géotechnique
+- 💻 Innovation numérique et outils d’aide à la décision
 
 ## 🛠️ Domaines et outils
 
-**Génie rural**
-- Infrastructures et aménagements ruraux
-- Hydraulique et alimentation en eau potable
-- Assainissement et gestion des eaux pluviales
-- Topographie et suivi des travaux
+**Génie rural :** infrastructures, hydraulique, AEP, assainissement pluvial, topographie et suivi des travaux.
 
-**Développement et outils numériques**
-- Flutter & Dart
-- Git et GitHub
-- Firebase et Google Cloud — utilisés dans le cadre de projets et de mon apprentissage
+**Technologies utilisées dans mes projets et mon apprentissage :**
 
-## 🚀 Projet en cours : PATIENT
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=222222)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+
+## 🚀 Projet à découvrir : PATIENT
 
 **PATIENT — De l’idée au terrain**
 
-PATIENT est un projet d’application numérique orienté vers les métiers du génie rural, du bâtiment et des travaux de terrain. Son objectif est de réunir des outils pratiques, des ressources techniques et des fonctionnalités de calcul et de suivi dans un même environnement.
+Application en développement destinée à accompagner les étudiants, techniciens et professionnels du génie rural, des infrastructures, de l’hydraulique, de la topographie et de l’assainissement.
 
-Le projet évolue progressivement : développement, amélioration de l’expérience utilisateur, tests et préparation de versions pour Android et ordinateur.
+Le projet rassemble des outils de calcul, des ressources techniques et des fonctions de suivi et de gestion de terrain. Il évolue par étapes, avec des tests et des validations progressives.
 
-## 🎯 Ce qui me motive
+➡️ **[Découvrir le dépôt PATIENT](https://github.com/patient-degan/patient-app)**
+
+## 🎯 Mes centres d’intérêt
 
 - Concevoir des solutions utiles aux professionnels et aux communautés
 - Approfondir mes compétences techniques et numériques
@@ -50,6 +56,6 @@ Je suis ouvert aux échanges, aux collaborations et aux opportunités autour du 
 ---
 
 <p align="center">
-  <strong>DEGAN Mahugnon Kpatindé Patient</strong><br>
+  <strong>DEGAN Mahugnon Kpatindé Patient</strong><br/>
   <em>De l’idée au terrain.</em>
 </p>
