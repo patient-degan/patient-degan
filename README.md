@@ -22,7 +22,9 @@ Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique
 ## 🎓 Formation technique et expérience professionnelle
 
 - Titulaire du **DTI**.
-- **Stage professionnel de six mois chez ETONAM SERVICES**, réalisé dans le cadre de cette formation technique.
+- **Stage professionnel de six mois chez ETONAM SERVICES**, en qualité de **superviseur de chantier**.
+- Élaboration du **DQE complet (Devis Quantitatif et Estimatif)** des travaux à réaliser.
+- Suivi et supervision de l'exécution des travaux jusqu'à leur achèvement.
 
 Cette expérience professionnelle est présentée séparément de mes stages académiques et de mes travaux pratiques universitaires.
 
