@@ -42,6 +42,10 @@ Le projet rassemble des outils de calcul, des ressources techniques et des fonct
 
 Le code source de PATIENT est actuellement conservé dans un dépôt privé pendant la phase de développement et de bêta-test. Consultez la [présentation publique de PATIENT](PATIENT.md) pour découvrir sa vision, ses domaines de travail et son état d’avancement.
 
+## 🧰 Portfolio
+
+Découvrez mes expériences de terrain, travaux académiques et domaines de formation dans mon [portfolio professionnel](PORTFOLIO.md).
+
 ## 🎯 Mes centres d’intérêt
 
 - Concevoir des solutions utiles aux professionnels et aux communautés
