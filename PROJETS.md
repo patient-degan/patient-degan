@@ -24,7 +24,7 @@ Voir la [présentation publique de PATIENT](PATIENT.md).
 
 ### ETONAM SERVICES — Stage professionnel en supervision de chantier
 
-**Durée :** neuf mois, de mars à novembre 2026.  
+**Durée :** neuf mois, en 2025.  
 **Cadre :** chantier de rénovation, travail en équipe.
 
 Missions réalisées :
