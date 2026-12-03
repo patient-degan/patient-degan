@@ -27,7 +27,7 @@ Je suis actuellement en formation universitaire et ne me présente pas comme ing
 ## Formation technique et expérience professionnelle
 
 ### DTI — stage professionnel chez ETONAM SERVICES
-Titulaire du **Diplôme de Technicien Industriel (DTI)**, obtenu en **2023** au **Lycée Technique et Professionnel de Pobè**, spécialité **Bâtiment et Travaux Publics**, j’ai effectué un stage professionnel chez **ETONAM SERVICES**, de **mars à novembre 2026**, sur un chantier de rénovation, au sein d’une équipe. J’y ai assuré des missions de **supervision de chantier**.
+Titulaire du **Diplôme de Technicien Industriel (DTI)**, obtenu en **2023** au **Lycée Technique et Professionnel de Pobè**, spécialité **Bâtiment et Travaux Publics**, j’ai effectué un stage professionnel chez **ETONAM SERVICES**, pendant **neuf mois, de mars à novembre 2026**, sur un chantier de rénovation, au sein d’une équipe. J’y ai assuré des missions de **supervision de chantier**.
 
 Mes principales missions étaient :
 - **Élaboration du DQE complet** (Devis Quantitatif et Estimatif) des travaux à réaliser.
