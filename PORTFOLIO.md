@@ -15,9 +15,13 @@ Je développe progressivement mes connaissances techniques à travers les enseig
 ## Formation technique et expérience professionnelle
 
 ### DTI — stage professionnel chez ETONAM SERVICES
-Titulaire du **DTI**, j’ai effectué un **stage professionnel de six mois au sein de l’entreprise ETONAM SERVICES**. Cette expérience constitue une étape distincte de mes stages académiques, de mes immersions universitaires et de mes périodes de perfectionnement.
+Titulaire du **DTI**, j’ai effectué un **stage professionnel de six mois au sein de l’entreprise ETONAM SERVICES**, en qualité de **superviseur de chantier**.
 
-Elle fait partie de mon parcours de formation technique et de découverte du milieu professionnel.
+Mes principales missions étaient :
+- **Élaboration du DQE complet** (Devis Quantitatif et Estimatif) des travaux à réaliser.
+- **Suivi et supervision de l’exécution des travaux** jusqu’à leur achèvement.
+
+Cette expérience m’a permis de participer à la préparation des travaux, à leur suivi sur le terrain et à leur conduite jusqu’à terme. Elle est distincte de mes stages académiques, immersions et périodes de perfectionnement.
 
 ## Stages académiques, immersions et perfectionnement
 
