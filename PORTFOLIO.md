@@ -12,6 +12,13 @@ Ce portfolio présente mon parcours de formation en génie rural : stages acadé
 
 Je développe progressivement mes connaissances techniques à travers les enseignements, les travaux pratiques et les stages intégrés à mon parcours universitaire. En parallèle, je m’intéresse personnellement au numérique et à la création d’outils informatiques.
 
+## Formation technique et expérience professionnelle
+
+### DTI — stage professionnel chez ETONAM SERVICES
+Titulaire du **DTI**, j’ai effectué un **stage professionnel de six mois au sein de l’entreprise ETONAM SERVICES**. Cette expérience constitue une étape distincte de mes stages académiques, de mes immersions universitaires et de mes périodes de perfectionnement.
+
+Elle fait partie de mon parcours de formation technique et de découverte du milieu professionnel.
+
 ## Stages académiques, immersions et perfectionnement
 
 ### Stage académique / immersion en suivi de travaux — Pobè
