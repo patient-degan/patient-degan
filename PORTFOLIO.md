@@ -57,6 +57,15 @@ Travail de groupe autour du thème **« Mise en œuvre de la GIRE »**, réalis�
 
 Ces travaux relèvent de la formation universitaire et des exercices pratiques réalisés dans le cadre des cours.
 
+## Compétences pratiques complémentaires
+
+En complément de ma formation en infrastructures rurales et assainissement, j'ai également développé des connaissances et aptitudes pratiques dans les domaines suivants :
+
+- **Conduite de tracteur** : pratique de la conduite et familiarisation avec l'utilisation d'un tracteur.
+- **Agronomie** : connaissances de base de certains aspects du domaine agronomique et intérêt pour les activités agricoles.
+
+Ces compétences viennent compléter mon intérêt pour le monde rural et les réalités du terrain.
+
 ## Compétences numériques personnelles
 
 En dehors de ma formation en génie rural, le numérique constitue un domaine d’apprentissage et de développement personnel. Je m’intéresse notamment à :
