@@ -19,6 +19,13 @@ Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique
 - 🗺️ Topographie, relevés de terrain et géotechnique
 - 💻 Innovation numérique et outils d’aide à la décision
 
+## 🎓 Formation technique et expérience professionnelle
+
+- Titulaire du **DTI**.
+- **Stage professionnel de six mois chez ETONAM SERVICES**, réalisé dans le cadre de cette formation technique.
+
+Cette expérience professionnelle est présentée séparément de mes stages académiques et de mes travaux pratiques universitaires.
+
 ## 🚜 Compétences pratiques complémentaires
 
 - Conduite de tracteur.
