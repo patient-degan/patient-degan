@@ -19,6 +19,13 @@ Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique
 - 🗺️ Topographie, relevés de terrain et géotechnique
 - 💻 Innovation numérique et outils d’aide à la décision
 
+## 🚜 Compétences pratiques complémentaires
+
+- Conduite de tracteur.
+- Connaissances de base en agronomie et intérêt pour les activités agricoles.
+
+Ces acquis complètent ma formation en génie rural et mon intérêt pour les réalités du monde rural.
+
 ## 🛠️ Domaines et outils
 
 **Génie rural :** infrastructures, hydraulique, AEP, assainissement pluvial, topographie et suivi des travaux.
