@@ -12,6 +12,10 @@ Ce portfolio présente mon parcours de formation en génie rural : stages acadé
 
 Je développe progressivement mes connaissances techniques à travers les enseignements, les travaux pratiques et les stages intégrés à mon parcours universitaire. En parallèle, je m’intéresse personnellement au numérique et à la création d’outils informatiques.
 
+## Activité complémentaire — conseil en génie civil
+
+J’exerce également une activité de **consultant en génie civil**, en complément de mon parcours de formation. Cette activité est présentée distinctement de mon statut d’étudiant et de mon stage professionnel chez ETONAM SERVICES.
+
 ## Formation technique et expérience professionnelle
 
 ### DTI — stage professionnel chez ETONAM SERVICES
