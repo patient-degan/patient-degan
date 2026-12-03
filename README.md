@@ -19,6 +19,10 @@ Mon ambition : faire le lien entre **l’ingénierie de terrain et le numérique
 - 🗺️ Topographie, relevés de terrain et géotechnique
 - 💻 Innovation numérique et outils d’aide à la décision
 
+## 🏗️ Activité complémentaire
+
+- Activité de **consultant en génie civil**, en complément de mon parcours de formation.
+
 ## 🎓 Formation technique et expérience professionnelle
 
 - Titulaire du **DTI**.
