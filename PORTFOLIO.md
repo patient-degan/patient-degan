@@ -1,8 +1,8 @@
-# Portfolio — Génie rural & innovation numérique
+# Portfolio — Formation en génie rural & compétences numériques
 
 ![Bannière professionnelle](https://raw.githubusercontent.com/patient-degan/patient-degan/main/assets/profile-banner.svg)
 
-Ce portfolio présente quelques expériences de terrain, travaux académiques et initiatives personnelles liés aux infrastructures rurales, à l’eau, à l’assainissement et au numérique.
+Ce portfolio présente mon parcours de formation en génie rural : stages académiques, périodes d’immersion et de perfectionnement, travaux pratiques de cours. Il distingue ces expériences pédagogiques de mes compétences numériques personnelles.
 
 ## Profil
 
@@ -10,73 +10,76 @@ Ce portfolio présente quelques expériences de terrain, travaux académiques et
 Étudiant en Licence 3 — Infrastructures Rurales et Assainissement (IRA)  
 École de Génie Rural — Université Nationale d’Agriculture, Bénin.
 
-Mon parcours associe formation technique, découverte des réalités de chantier et intérêt pour les outils numériques appliqués au génie rural.
+Je développe progressivement mes connaissances techniques à travers les enseignements, les travaux pratiques et les stages intégrés à mon parcours universitaire. En parallèle, je m’intéresse personnellement au numérique et à la création d’outils informatiques.
 
-## Expériences de terrain
+## Stages académiques, immersions et perfectionnement
 
-### Suivi et contrôle de travaux — Pobè
+### Stage académique / immersion en suivi de travaux — Pobè
 **Période : 3 août au 3 septembre 2026**  
-**Cadre :** stage à la Mairie de Pobè, au sein de la mission de contrôle BRIC.
+**Cadre :** Mairie de Pobè, auprès de la mission de contrôle BRIC.
 
-Activités auxquelles j’ai participé :
-- Mise en station et opérations de nivellement.
-- Relevés topographiques et vérification de cotes altimétriques.
-- Observation et suivi d’opérations de compactage.
-- Suivi de travaux de chaussée, de caniveaux et d’assainissement pluvial.
+Dans le cadre de cette expérience de formation, j’ai participé à des activités de terrain portant notamment sur :
+- La mise en station et les opérations de nivellement.
+- Les relevés topographiques et la vérification de cotes altimétriques.
+- L’observation et le suivi d’opérations de compactage.
+- Le suivi de travaux de chaussée, de caniveaux et d’assainissement pluvial.
 
-Cette expérience m’a permis de mieux comprendre l’organisation d’un chantier, l’importance des contrôles de terrain et la coordination entre les intervenants.
+Cette immersion m’a permis de découvrir plus concrètement l’organisation d’un chantier, les opérations de contrôle et la coordination des intervenants.
 
-### Stage de perfectionnement — irrigation et ouvrages sanitaires
-Participation à des activités pratiques portant notamment sur :
-- Le diagnostic et la réparation d’un système d’irrigation à bande perforée au CPEA.
-- Le suivi de travaux de réalisation d’un urinoir à deux cabines au CAHAA d’Awaï, dans le cadre d’un projet financé par les étudiants de la 7e promotion.
+### Stage de perfectionnement — irrigation et ouvrage sanitaire
+Cette période de perfectionnement a comporté des activités pratiques :
+- Au CPEA : diagnostic et réparation d’un système d’irrigation à bande perforée.
+- Au CAHAA d’Awaï : participation au suivi des travaux de réalisation d’un urinoir à deux cabines, dans le cadre d’un projet financé par les étudiants de la 7e promotion.
 
-**Rôle déclaré :** chargé du suivi des travaux pour l’activité relative à l’ouvrage sanitaire.
+Pour l’activité relative à l’ouvrage sanitaire, j’ai assuré le suivi des travaux en tant que chargé du suivi.
 
-## Travaux académiques et domaines d’étude
+Ces activités s’inscrivent dans un parcours d’apprentissage et de perfectionnement ; elles ne sont pas présentées comme des prestations professionnelles indépendantes.
+
+## Travaux pratiques et travaux académiques de cours
 
 ### Adduction d’eau potable — Kétou
 Travail académique consacré à la **caractérisation et à la schématisation du réseau d’AEP ainsi qu’à la description de son fonctionnement**.
 
-Axes d’étude :
+Axes abordés :
 - Identification des composantes d’un réseau d’adduction d’eau potable.
 - Lecture et représentation schématique du réseau.
 - Compréhension du fonctionnement général des ouvrages et équipements.
 
 ### Gestion intégrée des ressources en eau (GIRE)
-Travail de groupe autour du thème **« Mise en œuvre de la GIRE »**, dans le cadre de la formation à l’École de Génie Rural.
+Travail de groupe autour du thème **« Mise en œuvre de la GIRE »**, réalisé dans le cadre des enseignements à l’École de Génie Rural.
 
-### Autres domaines de formation
+### Autres enseignements et travaux pratiques
 - Hydraulique agricole et irrigation.
 - Topographie et nivellement.
 - Assainissement pluvial et ouvrages de drainage.
-- Infrastructures rurales et suivi de chantier.
 - Qualité de l’eau et adduction d’eau potable.
+- Infrastructures rurales et notions de suivi de chantier.
 
-Ces éléments décrivent des travaux de formation et de participation ; ils ne constituent pas une revendication d’expertise professionnelle indépendante.
+Ces travaux relèvent de la formation universitaire et des exercices pratiques réalisés dans le cadre des cours.
 
-## Initiative numérique : PATIENT
+## Compétences numériques personnelles
 
-**PATIENT — De l’idée au terrain** est un projet personnel d’application numérique en développement, orienté vers les besoins des étudiants, techniciens et professionnels du génie rural.
+En dehors de ma formation en génie rural, le numérique constitue un domaine d’apprentissage et de développement personnel. Je m’intéresse notamment à :
+- La création et l’amélioration de projets numériques.
+- L’utilisation de Git et GitHub pour organiser le travail et suivre les versions.
+- La découverte de Flutter et Dart pour le développement d’applications.
+- L’exploration de Firebase et Google Cloud dans le cadre de projets personnels.
 
-Le projet vise notamment à organiser des outils de calcul, des ressources techniques et des fonctions utiles aux activités de terrain.
+Ces compétences sont développées à titre personnel et évoluent avec la pratique.
+
+### Projet personnel : PATIENT
+
+**PATIENT — De l’idée au terrain** est un projet personnel d’application numérique en cours de développement. Il traduit mon intérêt pour le numérique et mon envie d’explorer des outils pouvant, à terme, accompagner les activités du génie rural.
 
 - [Consulter la présentation publique de PATIENT](PATIENT.md)
 - État : développement et préparation de la bêta privée.
 - Le code source et les éléments internes restent privés pendant cette phase.
 
-## Compétences mobilisées et en développement
+## Orientation
 
-- Lecture et compréhension de situations de chantier.
-- Relevés topographiques et nivellement.
-- Sensibilisation aux contrôles de travaux et au suivi d’exécution.
-- Notions en hydraulique, AEP, irrigation et assainissement.
-- Documentation technique et présentation de travaux.
-- Découverte des outils numériques de développement et de gestion de projet.
+Je souhaite continuer à renforcer mes connaissances en infrastructures rurales, hydraulique, eau et assainissement, tout en développant mes compétences personnelles dans le domaine du numérique.
 
-## Contact et collaboration
-
-Je suis intéressé par les échanges, les stages, les collaborations académiques et les opportunités d’apprentissage dans les domaines du génie rural, de l’eau, de l’assainissement, des infrastructures et de l’innovation numérique.
+Je suis intéressé par les stages académiques, les immersions, les opportunités de perfectionnement, les travaux collaboratifs et les échanges autour de ces domaines.
 
 ---
 
