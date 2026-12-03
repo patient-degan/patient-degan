@@ -27,13 +27,13 @@ Je suis actuellement en formation universitaire et ne me présente pas comme ing
 ## Formation technique et expérience professionnelle
 
 ### DTI — stage professionnel chez ETONAM SERVICES
-Titulaire du **DTI**, j’ai effectué un **stage professionnel de six mois au sein de l’entreprise ETONAM SERVICES**, en qualité de **superviseur de chantier**.
+Titulaire du **Diplôme de Technicien Industriel (DTI)**, obtenu en **2023** au **Lycée Technique et Professionnel de Pobè**, spécialité **Bâtiment et Travaux Publics**, j’ai effectué un stage professionnel chez **ETONAM SERVICES**, de **mars à novembre 2026**, sur un chantier de rénovation, au sein d’une équipe. J’y ai assuré des missions de **supervision de chantier**.
 
 Mes principales missions étaient :
 - **Élaboration du DQE complet** (Devis Quantitatif et Estimatif) des travaux à réaliser.
 - **Suivi et supervision de l’exécution des travaux** jusqu’à leur achèvement.
 
-Cette expérience m’a permis de participer à la préparation des travaux, à leur suivi sur le terrain et à leur conduite jusqu’à terme. Elle est distincte de mes stages académiques, immersions et périodes de perfectionnement.
+Cette expérience m’a permis de participer à la préparation des travaux, à leur suivi sur le terrain et à leur conduite jusqu’à leur achèvement. Elle est distincte de mes stages académiques, immersions et périodes de perfectionnement.
 
 ## Stages académiques, immersions et perfectionnement
 
@@ -88,6 +88,23 @@ En complément de ma formation en infrastructures rurales et assainissement, j'a
 - **Agronomie** : connaissances de base de certains aspects du domaine agronomique et intérêt pour les activités agricoles.
 
 Ces compétences viennent compléter mon intérêt pour le monde rural et les réalités du terrain.
+
+## Compétences techniques et logiciels
+
+Mes connaissances et aptitudes techniques comprennent notamment :
+- Métrés et élaboration de DQE (Devis Quantitatif et Estimatif).
+- Lecture de plans et dessin technique.
+- Notions et connaissances en béton armé et maçonnerie.
+- Gestion, suivi et contrôle de chantier.
+- Assainissement et irrigation.
+- Connaissances de base en agronomie et conduite de tracteur.
+
+**Logiciels utilisés :** Archicad, Excel, Word et PowerPoint. Les niveaux de maîtrise ne sont pas précisés ici.
+
+## Langues et mobilité
+
+- **Langues :** français, fon, nagot et goun.
+- **Mobilité :** Bénin.
 
 ## Compétences numériques personnelles
 
