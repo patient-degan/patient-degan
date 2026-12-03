@@ -33,7 +33,7 @@ Je suis étudiant en Licence 3 IRA et ne me présente pas comme ingénieur dipl�
 ## 🎓 Formation technique et expérience professionnelle
 
 - Titulaire du **Diplôme de Technicien Industriel (DTI)**, obtenu en **2023** au **Lycée Technique et Professionnel de Pobè**, spécialité **Bâtiment et Travaux Publics**.
-- **Stage professionnel chez ETONAM SERVICES**, de **mars à novembre 2026**, sur un chantier de rénovation, en équipe, en qualité de **superviseur de chantier**.
+- **Stage professionnel chez ETONAM SERVICES**, pendant **neuf mois, de mars à novembre 2026**, sur un chantier de rénovation, en équipe, en qualité de **superviseur de chantier**.
 - Élaboration du **DQE complet (Devis Quantitatif et Estimatif)** des travaux à réaliser.
 - Suivi et supervision de l'exécution des travaux jusqu'à leur achèvement.
 
